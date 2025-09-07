@@ -1,0 +1,44 @@
+{
+  "Réclamations": {
+    "Assurance": {
+      "Auto": {
+        "Fichiers": []
+      },
+      "Habitation": {
+        "Fichiers": [
+          {
+            "path": "C:/Users/karlh/Downloads/donnees_comparatives_2024_2025.xlsx",
+            "favori": false
+          }
+        ]
+      }
+    },
+    "Banque": {
+      "Fichiers": []
+    }
+  },
+  "Autres": {
+    "Liste de personnes": {
+      "Fichiers": []
+    },
+    "Tableau financier": {
+      "Fichiers": []
+    },
+    "Inconnu": {
+      "Fichiers": [
+        {
+          "path": "C:/Users/karlh/Downloads/wxwxwods.xlsx",
+          "favori": false
+        },
+        {
+          "path": "C:/Users/karlh/Downloads/RECLAMATIONS .xlsx",
+          "favori": false
+        },
+        {
+          "path": "C:/Users/karlh/Downloads/donnees_par_mois_2024_2025.xlsx",
+          "favori": false
+        }
+      ]
+    }
+  }
+}
